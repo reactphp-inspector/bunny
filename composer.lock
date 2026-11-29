@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "17f9951a7720512d72e28f9ce8decd40",
+    "content-hash": "e387aa327d8c5bee7ecc89b09e0f3fc2",
     "packages": [
         {
             "name": "brick/math",
@@ -68,16 +68,16 @@
         },
         {
             "name": "bunny/bunny",
-            "version": "v0.6.0-alpha.4",
+            "version": "v0.6.0-beta.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jakubkulhan/bunny.git",
-                "reference": "29d675881b58f8c6a24872b4837fcb097b566024"
+                "reference": "da1c7aa3ff71da16c4aaec6ee51d2bf1386b2752"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jakubkulhan/bunny/zipball/29d675881b58f8c6a24872b4837fcb097b566024",
-                "reference": "29d675881b58f8c6a24872b4837fcb097b566024",
+                "url": "https://api.github.com/repos/jakubkulhan/bunny/zipball/da1c7aa3ff71da16c4aaec6ee51d2bf1386b2752",
+                "reference": "da1c7aa3ff71da16c4aaec6ee51d2bf1386b2752",
                 "shasum": ""
             },
             "require": {
@@ -135,9 +135,10 @@
             ],
             "support": {
                 "issues": "https://github.com/jakubkulhan/bunny/issues",
-                "source": "https://github.com/jakubkulhan/bunny/tree/v0.6.0-alpha.4"
+                "source": "https://github.com/jakubkulhan/bunny/tree/v0.6.0-beta.1"
             },
-            "time": "2026-08-03T18:56:22+00:00"
+            "time": "2026-11-27T19:10:43+00:00",
+            "published-time": "2026-11-29T16:42:16+00:00"
         },
         {
             "name": "composer/semver",
@@ -262,7 +263,8 @@
                 "issues": "https://github.com/igorw/evenement/issues",
                 "source": "https://github.com/igorw/evenement/tree/v3.0.2"
             },
-            "time": "2023-08-08T05:53:35+00:00"
+            "time": "2023-08-08T05:53:35+00:00",
+            "published-time": "2023-08-08T08:34:49+00:00"
         },
         {
             "name": "nyholm/psr7",
@@ -1338,7 +1340,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2022-11-30T15:59:55+00:00"
+            "time": "2022-11-30T15:59:55+00:00",
+            "published-time": "2022-11-30T16:03:35+00:00"
         },
         {
             "name": "react/dns",
@@ -1414,7 +1417,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2025-11-18T19:34:28+00:00"
+            "time": "2025-11-18T19:34:28+00:00",
+            "published-time": "2025-11-18T19:35:06+00:00"
         },
         {
             "name": "react/event-loop",
@@ -1641,7 +1645,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2025-11-19T20:47:34+00:00"
+            "time": "2025-11-19T20:47:34+00:00",
+            "published-time": "2025-11-19T20:48:23+00:00"
         },
         {
             "name": "react/stream",
@@ -1719,7 +1724,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2024-06-11T12:45:25+00:00"
+            "time": "2024-06-11T12:45:25+00:00",
+            "published-time": "2024-06-11T12:48:34+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
